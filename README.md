@@ -147,6 +147,7 @@ teams to deliver high-quality solutions.
 **Designing sustainable architectures.**  
 **Empowering engineering teams.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-nuruzi-181717?style=for-the-badge&logo=github)](https://github.com/nuruzi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammad%20Norouzi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nuruzi)
+[![GitHub](https://img.shields.io/badge/GitHub-nuruzi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuruzi)
 
 </div>
